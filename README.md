@@ -135,7 +135,7 @@ Teknologi yang saya gunakan, kerjakan, dan sedang dalam proses saya dalami.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rz-sbl18&bg_color=0a0f1f&color=00e5ff&line=8b5cf6&point=ff2bd6&area=true&area_color=8b5cf6&hide_border=true" alt="Contribution activity graph" />
+<img src="https://raw.githubusercontent.com/rz-sbl18/rz-sbl18/output/github-activity-graph.svg" alt="Contribution activity graph" />
 
 <br/><br/>
 
