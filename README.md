@@ -71,9 +71,6 @@ Teknologi yang saya gunakan, kerjakan, dan sedang dalam proses saya dalami.
     <td width="50%" valign="top">
       <img width="100%" src="https://raw.githubusercontent.com/rz-sbl18/rz-sbl18/main/assets/card-safepass.svg" alt="SAFEPASS: native Android password manager concept, Kotlin, SQLite" />
     </td>
-    <td width="50%" valign="top">
-      <img width="100%" src="https://raw.githubusercontent.com/rz-sbl18/rz-sbl18/main/assets/card-woodland-witms.svg" alt="WOODLAND WITMS: web based tourism operations concept, PHP, Laravel, MySQL" />
-    </td>
   </tr>
 </table>
 
